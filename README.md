@@ -1,1 +1,1 @@
-# Alexitha_Strategic_OS_Validation
+This repository validates Alexitha as an embedded strategic reasoning agent inside Axiom OS, using Tenet-backed game-theoretic primitives to resolve scheduling contention, resource allocation, repeated process interactions, and welfare-preserving interventions.
